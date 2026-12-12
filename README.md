@@ -1,4 +1,4 @@
-# DataFlow — Python Data Processing and SQLite Integration
+# DataFlow - Python Data Processing and SQLite Integration
 
 DataFlow is a collection of three Python tasks developed for the AccuKnox AI Security Engineer technical assignment. It demonstrates REST API integration, JSON and CSV data processing, SQLite database operations, and data visualization.
 
