@@ -39,7 +39,7 @@ Create and activate a virtual environment (Windows PowerShell):
 
 ```powershell
 python -m venv dataflow
-.\dataflow\Scripts\Activate.ps1
+.\dataflow\Scripts\Activate
 ```
 
 Install the dependencies:
