@@ -1,0 +1,15 @@
+# Virtual environment
+dataflow/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated SQLite databases
+*.db
+
+# Environment variables
+.env
+
+# IDE configuration
+.vscode/
