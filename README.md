@@ -52,7 +52,7 @@ SQLite is available through Python's built-in `sqlite3` module and does not requ
 
 ## Usage
 
-### Task 1 — API Data Retrieval and Storage
+### Task_1_API Data Retrieval and Storage
 
 Data source: [Open Library Search API](https://openlibrary.org/dev/docs/api/search)
 
@@ -76,7 +76,7 @@ Total books in database: 10
 Books stored successfully.
 ```
 
-### Task 2 — Data Processing and Visualization
+### Task_2_Data Processing and Visualization
 
 Data source: [Student Engagement and Performance dataset](https://huggingface.co/datasets/vunderkind/student-engagement-and-performance), accessed through the Hugging Face Dataset Viewer API.
 
@@ -90,7 +90,7 @@ cd ..
 
 Observed result: 50 student records with an average exam score of **84.74**. The result may change if the source data changes.
 
-### Task 3 — CSV Data Import
+### Task_3_CSV Data Import
 
 The script reads the local `data.csv` file using Pandas, converts rows into tuples, and inserts them into the `users` table in `data_csv.db`. A unique email constraint and `INSERT OR IGNORE` prevent duplicate email entries.
 
