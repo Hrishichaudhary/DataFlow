@@ -1,12 +1,9 @@
 import matplotlib.pyplot as plt
 
 def visualize_scores(student_ids, scores):
-
-    # Calculate average score
     
     average_score = sum(scores)/len(scores)
 
-    # Print average score
     print("Average score:", average_score)
 
     plt.figure(figsize=(14, 6))

@@ -17,11 +17,10 @@ def main():
 
         print("Books stored successfully.")
     except requests.exceptions.RequestException as error:
-        # Print API error message
         print(f"API error: {error}")
 
     except sqlite3.Error as error:
-        # Print database error message
+
         print(f"Database error: {error}")
 
 if __name__ == "__main__":

@@ -27,7 +27,6 @@ def fetch_scores():
         scores.append(final_exam_score)
         student_ids.append(student_id)
 
-    # average_scores = sum(scores)/len(scores)
 
     return student_ids, scores
 
